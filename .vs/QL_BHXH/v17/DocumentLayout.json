@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\source\\ConsoleApp1\\TranQuocThanh_NguyenDacTung_TrangKiemTai_HoVanTuan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC126B1-0179-420B-B72A-FBBE6B2D8C0A}|QL_BHXH\\QL_BHXH.csproj|d:\\source\\consoleapp1\\tranquocthanh_nguyendactung_trangkiemtai_hovantuan\\ql_bhxh\\quanlybhxh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC126B1-0179-420B-B72A-FBBE6B2D8C0A}|QL_BHXH\\QL_BHXH.csproj|solutionrelative:ql_bhxh\\quanlybhxh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC126B1-0179-420B-B72A-FBBE6B2D8C0A}|QL_BHXH\\QL_BHXH.csproj|D:\\source\\ConsoleApp1\\TranQuocThanh_NguyenDacTung_TrangKiemTai_HoVanTuan\\ql_bhxh\\nguoilaodong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC126B1-0179-420B-B72A-FBBE6B2D8C0A}|QL_BHXH\\QL_BHXH.csproj|solutionrelative:ql_bhxh\\nguoilaodong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC126B1-0179-420B-B72A-FBBE6B2D8C0A}|QL_BHXH\\QL_BHXH.csproj|D:\\source\\ConsoleApp1\\TranQuocThanh_NguyenDacTung_TrangKiemTai_HoVanTuan\\ql_bhxh\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC126B1-0179-420B-B72A-FBBE6B2D8C0A}|QL_BHXH\\QL_BHXH.csproj|solutionrelative:ql_bhxh\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC126B1-0179-420B-B72A-FBBE6B2D8C0A}|QL_BHXH\\QL_BHXH.csproj|D:\\source\\ConsoleApp1\\TranQuocThanh_NguyenDacTung_TrangKiemTai_HoVanTuan\\ql_bhxh\\giaidoanbhxh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC126B1-0179-420B-B72A-FBBE6B2D8C0A}|QL_BHXH\\QL_BHXH.csproj|solutionrelative:ql_bhxh\\giaidoanbhxh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GiaiDoanBHXH.cs",
+              "DocumentMoniker": "D:\\source\\ConsoleApp1\\TranQuocThanh_NguyenDacTung_TrangKiemTai_HoVanTuan\\QL_BHXH\\GiaiDoanBHXH.cs",
+              "RelativeDocumentMoniker": "QL_BHXH\\GiaiDoanBHXH.cs",
+              "ToolTip": "D:\\source\\ConsoleApp1\\TranQuocThanh_NguyenDacTung_TrangKiemTai_HoVanTuan\\QL_BHXH\\GiaiDoanBHXH.cs",
+              "RelativeToolTip": "QL_BHXH\\GiaiDoanBHXH.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T14:39:15.465Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QuanLyBHXH.cs",
+              "DocumentMoniker": "D:\\source\\ConsoleApp1\\TranQuocThanh_NguyenDacTung_TrangKiemTai_HoVanTuan\\QL_BHXH\\QuanLyBHXH.cs",
+              "RelativeDocumentMoniker": "QL_BHXH\\QuanLyBHXH.cs",
+              "ToolTip": "D:\\source\\ConsoleApp1\\TranQuocThanh_NguyenDacTung_TrangKiemTai_HoVanTuan\\QL_BHXH\\QuanLyBHXH.cs",
+              "RelativeToolTip": "QL_BHXH\\QuanLyBHXH.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T14:39:35.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NguoiLaoDong.cs",
+              "DocumentMoniker": "D:\\source\\ConsoleApp1\\TranQuocThanh_NguyenDacTung_TrangKiemTai_HoVanTuan\\QL_BHXH\\NguoiLaoDong.cs",
+              "RelativeDocumentMoniker": "QL_BHXH\\NguoiLaoDong.cs",
+              "ToolTip": "D:\\source\\ConsoleApp1\\TranQuocThanh_NguyenDacTung_TrangKiemTai_HoVanTuan\\QL_BHXH\\NguoiLaoDong.cs",
+              "RelativeToolTip": "QL_BHXH\\NguoiLaoDong.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T14:38:58.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\source\\ConsoleApp1\\TranQuocThanh_NguyenDacTung_TrangKiemTai_HoVanTuan\\QL_BHXH\\Program.cs",
+              "RelativeDocumentMoniker": "QL_BHXH\\Program.cs",
+              "ToolTip": "D:\\source\\ConsoleApp1\\TranQuocThanh_NguyenDacTung_TrangKiemTai_HoVanTuan\\QL_BHXH\\Program.cs",
+              "RelativeToolTip": "QL_BHXH\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T14:37:44.189Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
